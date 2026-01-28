@@ -20,7 +20,7 @@ BANKING_WITHDRAW_COOLDOWN_MINUTES: Final[int]
 # gambling
 GAMBLE_DICE_SIDES: Final[int]
 GAMBLE_WIN_TARGET: Final[int]
-GAMBLE_MULTIPLIER_CDF: Final[tuple[tuple[int, int], ...]]
+GAMBLE_MULTIPLIER_CDF: Final[tuple[tuple[int, float], ...]]
 
 COINFLIP_WIN_MULTIPLIER: Final[float]
 COINFLIP_MIN_BET: Final[int]
